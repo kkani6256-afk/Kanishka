@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toyland Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Shop Name -->
+  <header>
+    <h1>Toyland Shop</h1>
+  </header>
+
+  <!-- Products Section -->
+  <main>
+    <section class="products">
+
+      <div class="product">
+        <img id="barbie-img" src="" alt="Barbie Princess">
+        <h2>Barbie Princess</h2>
+        <input type="file" accept="image/*" onchange="previewImage(event, 'barbie-img', this)">
+        <button onclick="buyNow('Barbie Princess')">Buy</button>
+      </div>
+
+      <div class="product">
+        <img id="teddy-img" src="" alt="Teddy Bear">
+        <h2>Teddy Bear</h2>
+        <input type="file" accept="image/*" onchange="previewImage(event, 'teddy-img', this)">
+        <button onclick="buyNow('Teddy Bear')">Buy</button>
+      </div>
+
+      <div class="product">
+        <img id="car-img" src="" alt="Racing Car">
+        <h2>Racing Car</h2>
+        <input type="file" accept="image/*" onchange="previewImage(event, 'car-img', this)">
+        <button onclick="buyNow('Racing Car')">Buy</button>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Contact Info -->
+  <section class="contact">
+    <h3>Contact Us</h3>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Toyland Shop</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
